@@ -1,4 +1,3 @@
-import { User } from "lucide-react";
 import { Link } from "react-router-dom";
 import "../styles/Navbar.css";
 
@@ -44,9 +43,6 @@ export default function Navbar() {
         </ul>
       </nav>
 
-      <div className="avatar">
-        <User size={22} />
-      </div>
     </header>
   );
 }
