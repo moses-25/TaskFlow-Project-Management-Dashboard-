@@ -91,8 +91,8 @@ Follow these steps to run the project locally:
 | David Amani       | Moses Otieno   | Delphin Muhindo |
 | ----------------- | -------------- | --------------- |
 | SearchBar.jsx     | MemberCard.jsx | -               |
-| Sidebar           | Model.jsx      | -               |
-| StatisticCard.jsx | Navbar.jsx     | -               |
+| Navbar          | Model.jsx      | -               |
+| StatisticCard.jsx | Sidebar.jsx     | -               |
 | TaskCard.jsx      | ProjecCard.jsx | -               |
 
 ---
